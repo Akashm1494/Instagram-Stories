@@ -5,28 +5,33 @@
     margin: 0 auto;
     padding: 16px 0;
     background: #000;
+    border-bottom: 1px solid #262626;
+    overflow: hidden;
 }
 
 .stories-list {
     display: flex;
     gap: 12px;
-    overflow-x: auto;
-    padding: 0 16px;
+    overflow-x: scroll;
+    overflow-y: hidden;
+    padding: 0 16px 4px 16px;
     scrollbar-width: none;
-    /* Firefox */
     -ms-overflow-style: none;
-    /* IE/Edge */
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+    /* For smooth scrolling on iOS */
 }
 
+/* Hide Scrollbar */
 .stories-list::-webkit-scrollbar {
     display: none;
-    /* Chrome/Safari */
 }
 
 .story-item {
     flex-shrink: 0;
     cursor: pointer;
     transition: transform 0.2s ease;
+    width: 70px;
 }
 
 .story-item:active {

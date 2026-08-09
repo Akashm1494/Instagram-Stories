@@ -56,10 +56,10 @@ function StoryViewer({ stories, initialIndex, onClose }) {
                         <div
                             key={index}
                             className={`progress-bar ${index < currentIndex
-                                    ? 'completed'
-                                    : index === currentIndex
-                                        ? 'active'
-                                        : ''
+                                ? 'completed'
+                                : index === currentIndex
+                                    ? 'active'
+                                    : ''
                                 }`}
                         >
                             <div className="progress-fill"></div>
