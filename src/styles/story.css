@@ -252,10 +252,17 @@
     background: none;
     border: none;
     color: #fff;
-    font-size: 20px;
     cursor: pointer;
-    padding: 0;
+    padding: 8px;
     line-height: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s ease;
+}
+
+.post-options:hover {
+    opacity: 0.5;
 }
 
 .post-image {
@@ -285,15 +292,55 @@
 .action-btn {
     background: none;
     border: none;
-    font-size: 24px;
+    color: #fff;
     cursor: pointer;
-    padding: 0;
+    padding: 8px;
     line-height: 1;
-    transition: transform 0.2s ease;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.action-btn:hover {
+    opacity: 0.5;
 }
 
 .action-btn:active {
-    transform: scale(1.2);
+    opacity: 0.3;
+    transform: scale(0.9);
+}
+
+.action-btn svg {
+    display: block;
+}
+
+/* Like button animation */
+.action-btn.liked {
+    animation: likeAnimation 0.4s ease;
+}
+
+@keyframes likeAnimation {
+    0% {
+        transform: scale(1);
+    }
+
+    25% {
+        transform: scale(1.2);
+    }
+
+    50% {
+        transform: scale(0.95);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Saved button styling */
+.action-btn.saved svg {
+    fill: #fff;
 }
 
 .post-info {
